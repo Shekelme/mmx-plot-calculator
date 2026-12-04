@@ -2,6 +2,8 @@
 
 A small Python 3 command-line utility that estimates how many MMX **HDD plots** of selected `k` sizes and compression level can fit on a mounted filesystem.
 
+**Platform support: Ubuntu Linux only.** The calculator is developed and tested for Ubuntu. Windows and macOS are not supported; adapting it for those platforms is outside the scope of this project.
+
 It runs `mmx_posbench`, reads the reported **HDD** plot sizes (not SSD sizes), and searches for a combination of plot sizes that uses the largest possible amount of currently available filesystem space without exceeding it.
 
 ## Features
@@ -16,7 +18,7 @@ It runs `mmx_posbench`, reads the reported **HDD** plot sizes (not SSD sizes), a
 
 ## Requirements
 
-- Linux (or another system with Python 3 and a compatible `mmx_posbench` binary).
+- Ubuntu Linux.
 - Python 3.9 or newer.
 - A working `mmx_posbench` executable built from the [MMX node project](https://github.com/madMAx43v3r/mmx-node).
 - The target filesystem must already be mounted.
@@ -26,8 +28,8 @@ No third-party Python packages are required.
 ## Installation
 
 ```bash
-git clone https://github.com/Shekelme/mmx-plot-calculator2.git
-cd mmx-plot-calculator2
+git clone https://github.com/Shekelme/mmx-plot-calculator.git
+cd mmx-plot-calculator
 chmod +x mmx_plot_calc.py
 ```
 
